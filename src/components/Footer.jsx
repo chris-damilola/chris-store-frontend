@@ -33,7 +33,7 @@ function Footer() {
             {business?.socialLinks?.instagram && (
               <a
                 href={business.socialLinks.instagram}
-                target="_blank"
+                target="https://www.instagram.com/chris_luxurywears_"
                 rel="noopener noreferrer"
               >
                 Instagram <span aria-hidden="true">↗</span>
@@ -74,7 +74,9 @@ function Footer() {
           {business?.email && (
             <a href={`mailto:${business.email}`}>{business.email}</a>
           )}
-          {business?.phone && <a href={`tel:${business.phone}`}>{business.phone}</a>}
+          {business?.phone && (
+            <a href={`tel:${business.phone}`}>{business.phone}</a>
+          )}
           {business?.whatsappNumber && (
             <p>WhatsApp: {business.whatsappNumber}</p>
           )}
