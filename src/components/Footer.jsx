@@ -33,7 +33,7 @@ function Footer() {
             {business?.socialLinks?.instagram && (
               <a
                 href={business.socialLinks.instagram}
-                target="https://www.instagram.com/chris_luxurywears_"
+                target="_blank"
                 rel="noopener noreferrer"
               >
                 Instagram <span aria-hidden="true">↗</span>
